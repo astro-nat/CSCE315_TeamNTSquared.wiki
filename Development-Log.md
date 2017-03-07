@@ -1,3 +1,7 @@
+### 3.7.2017 - N. Cluck
+
+Updated API Readme
+
 ### 3.7.2017 - T. Lampkin
 
 Added application files and updates
