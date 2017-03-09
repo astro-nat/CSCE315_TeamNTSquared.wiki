@@ -1,3 +1,7 @@
+### 3.8.2017 - N. Cluck
+
+Uploaded latest changes to application
+
 ### 3.7.2017 - N. Cluck
 
 Updated API Readme
